@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng kí CLB Bóng chuyền</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #e6f2ff;
+        }
+
+        header {
+            background: #007acc;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 500px;
+            background: white;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        }
+
+        .container img {
+            width: 100%;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        .btn {
+            margin-top: 20px;
+            width: 100%;
+            background: #007acc;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #005f99;
+            transform: scale(1.03);
+        }
+
+        .back {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .back a {
+            text-decoration: none;
+            color: #007acc;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            background: #ddd;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>ĐĂNG KÍ THAM GIA CÂU LẠC BỘ BÓNG CHUYỀN</h1>
+</header>
+
+<div class="container">
+
+    <img src="bongchuyen2.jpg" alt="Đăng kí bóng chuyền">
+
+    <form onsubmit="return thongBao()">
+
+        <label>Họ và tên</label>
+        <input type="text" placeholder="Nhập họ và tên" required>
+
+        <label>Lớp</label>
+        <input type="text" placeholder="Ví dụ: 10A1" required>
+
+        <label>Giới tính</label>
+        <select required>
+            <option value="">-- Chọn giới tính --</option>
+            <option>Nam</option>
+            <option>Nữ</option>
+            <option>Khác</option>
+        </select>
+
+        <label>Email</label>
+        <input type="email" placeholder="example@email.com" required>
+
+        <label>Số điện thoại</label>
+        <input type="tel" placeholder="Nhập số điện thoại" required>
+
+        <label>Kinh nghiệm chơi bóng chuyền</label>
+        <select required>
+            <option value="">-- Chọn mức độ --</option>
+            <option>Chưa biết chơi</option>
+            <option>Biết cơ bản</option>
+            <option>Chơi tốt</option>
+            <option>Thi đấu đội trường</option>
+        </select>
+
+        <label>Lý do tham gia</label>
+        <textarea rows="4" placeholder="Nhập lý do bạn muốn tham gia..." required></textarea>
+
+        <button type="submit" class="btn">Gửi đăng kí</button>
+
+    </form>
+
+    <div class="back">
+        <a href="index.html">← Quay về trang chủ</a>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Câu lạc bộ Bóng chuyền
+</footer>
+
+<script>
+    function thongBao() {
+        alert("🎉 Đăng kí thành công! Chúng tôi sẽ liên hệ với bạn sớm nhất.");
+        return false;
+    }
+</script>
+
+</body>
+</html>
